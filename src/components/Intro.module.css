@@ -1,0 +1,28 @@
+.section { background: var(--bg-light); padding: 40px 0; border-bottom: 1px solid var(--border); }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.box {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 30px 36px;
+  box-shadow: var(--shadow);
+  border-left: 5px solid var(--accent);
+}
+.icon { font-size: 2.5rem; color: var(--accent); flex-shrink: 0; }
+.content h2 { font-size: 1.5rem; color: var(--primary); margin-bottom: 8px; }
+.content p { color: var(--text-light); font-size: 0.95rem; max-width: 700px; }
+.tagline {
+  display: inline-block;
+  margin-top: 10px;
+  background: var(--accent);
+  color: var(--white);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+@media (max-width: 768px) {
+  .box { flex-direction: column; text-align: center; padding: 24px 20px; }
+}

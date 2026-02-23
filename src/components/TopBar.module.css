@@ -1,0 +1,22 @@
+.topbar {
+  background: var(--primary-dark);
+  color: var(--white);
+  font-size: 0.78rem;
+  padding: 6px 0;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.text { opacity: 0.9; }
+.social { display: flex; gap: 12px; }
+.social a {
+  color: rgba(255,255,255,0.75);
+  transition: color var(--transition);
+  font-size: 0.85rem;
+}
+.social a:hover { color: var(--white); }

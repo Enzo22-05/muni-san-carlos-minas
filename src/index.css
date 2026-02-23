@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --primary: #1a5276;
+  --primary-dark: #154360;
+  --accent: #2e86c1;
+  --accent-light: #5dade2;
+  --text: #2c3e50;
+  --text-light: #6c757d;
+  --bg-light: #f4f6f9;
+  --border: #dee2e6;
+  --white: #ffffff;
+  --shadow: 0 2px 12px rgba(0,0,0,0.1);
+  --radius: 8px;
+  --transition: 0.3s ease;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.6;
+  margin: 0;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; padding: 0; margin: 0; }
